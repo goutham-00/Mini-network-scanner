@@ -1,0 +1,6 @@
+{
+  "name": "Mini Network Scanner",
+  "description": "Interactive TCP port scanner, banner grabber, and network security learning console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
